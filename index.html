@@ -122,6 +122,10 @@
       margin-bottom: 3rem;
     }
 
+    #message-sent:not(:target) {
+      display: none;
+    }
+
     .bubble-section form {
       max-width: 700px;
       margin: 0 auto;
@@ -464,7 +468,9 @@
     <section id="contact" class="bubble-section">
         <div class="container">
           <h2 class="section-title">Contact Me</h2>
+          <p id="message-sent" class="alert alert-success" role="status">Thanks! Your message was sent.</p>
           <form action="https://formsubmit.co/jorge.guetchom@gmail.com" method="POST">
+            <input type="hidden" name="_next" value="https://zorze23.github.io/ZorzePortfolio/#message-sent" />
             <input type="hidden" name="_subject" value="New message from your portfolio" />
             <div class="mb-3">
               <label for="name" class="form-label">Name</label>
