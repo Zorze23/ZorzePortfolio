@@ -10,6 +10,7 @@
   <meta property="og:description" content="I build software that helps people make decisions.">
   <meta property="og:url" content="https://zorze23.github.io/ZorzePortfolio/">
   <meta property="og:image" content="https://zorze23.github.io/ZorzePortfolio/images/preview.jpg">
+  <link rel="canonical" href="https://zorze23.github.io/ZorzePortfolio/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2314171c' d='M0 0h32v32H0z'/%3E%3Cpath d='M5 21c5 0 6-3 10-5s7 1 12-7' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
   <link rel="preload" href="fonts/SchibstedGrotesk.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css?v=22">
@@ -27,7 +28,7 @@
         <a href="#experience">Experience</a>
         <a href="#skillset">Skills</a>
         <a href="#contact">Contact</a>
-        <a href="Jorge%20resume.pdf?v=4" target="_blank" rel="noopener" class="cv">Résumé</a>
+        <a href="Jorge%20resume.pdf?v=5" data-goatcounter-click="resume" target="_blank" rel="noopener" class="cv">Résumé</a>
       </nav>
     </div>
   </header>
@@ -39,7 +40,7 @@
           <h1>Hi, I’m Jorge.</h1>
           <p class="lead">An idea is just a daydream until somebody opens a laptop. Mine’s already open. What have you been daydreaming about?</p>
           <p class="seek">Software engineering student seeking a Co-op for Summer 2027</p>
-          <div class="row"><a class="btn" href="#projects">See my projects</a> <a class="btn line" href="Jorge%20resume.pdf?v=4" target="_blank" rel="noopener">Résumé</a></div>
+          <div class="row"><a class="btn" href="#projects">See my projects</a> <a class="btn line" href="Jorge%20resume.pdf?v=5" data-goatcounter-click="resume" target="_blank" rel="noopener">Résumé</a></div>
         </div>
         <img src="images/jorge-dusty-blue.webp" width="1076" height="1076" alt="Jorge smiling, in a navy fleece" fetchpriority="high">
       </div>
@@ -75,7 +76,7 @@
           <h2>Transportation safety dashboards</h2>
           <p class="fact">Used by more than 120 staff.</p>
           <p>Three Power BI dashboards on air, marine and rail safety in Canada, built in a team of three at the Transportation Safety Board. The data is public and shared with permission.</p>
-          <a class="btn" href="PowerBI_Dashboards.pdf" target="_blank" rel="noopener">See the dashboards</a>
+          <a class="btn" href="PowerBI_Dashboards.pdf" data-goatcounter-click="open-dashboards" target="_blank" rel="noopener">See the dashboards</a>
         </div>
         <div class="boards">
           <img src="images/dashboard-air.webp" width="880" height="1705" alt="Air safety dashboard in blue, with tables, charts and a map of Canada">
@@ -91,7 +92,7 @@
           <h2>NutriVue</h2>
           <p class="fact">Photo in, calories out.</p>
           <p>An AI nutrition tracker. Gemini’s vision model identifies the foods and portions in a photo of your meal, then the app works out calories and macros from USDA data. Built with TypeScript, Python and PostgreSQL.</p>
-          <a class="btn" href="https://nutrivue-frontend.vercel.app/" target="_blank" rel="noopener">Try NutriVue</a>
+          <a class="btn" href="https://nutrivue-frontend.vercel.app/" data-goatcounter-click="open-nutrivue" target="_blank" rel="noopener">Try NutriVue</a>
         </div>
         <img class="shot" src="images/nutrivue.webp" width="1040" height="740" alt="NutriVue’s meal scanner screen, in French" loading="lazy">
       </div>
@@ -104,7 +105,7 @@
           <p class="fact">Pick your seat and see the view from it.</p>
           <p>Choose a venue in Toronto, Ottawa or Montreal, select a section, row and seat, then look around in 3D before you buy a ticket. It’s especially useful for concerts, where the view of the stage changes a lot from one section to the next.</p>
           <p>Made with JavaScript and Three.js, using AI-assisted development. Event dates and ticket links stay up to date automatically.</p>
-          <a class="btn" href="https://zorze23.github.io/seatview/" target="_blank" rel="noopener">Find your seat</a>
+          <a class="btn" href="https://zorze23.github.io/seatview/" data-goatcounter-click="open-seatview" target="_blank" rel="noopener">Find your seat</a>
         </div>
         <div class="view">
           <div class="shot film"><video id="seatVid" poster="video/seatview-soccer.jpg" width="1040" height="740" muted loop playsinline preload="none" aria-label="Recording of SeatView: picking a seat behind the goal, then watching a soccer match from it"></video><button type="button" id="seatPlay" aria-label="Pause video">Pause</button></div>
@@ -124,7 +125,7 @@
           <h2>Flip N Match</h2>
           <p class="fact">Match every pair before time runs out.</p>
           <p>A memory card game built in React, with three difficulty levels, a countdown and a flip counter. Try a quick round with three pairs here, or play the full version.</p>
-          <a class="btn" href="https://flipnmatch.onrender.com/" target="_blank" rel="noopener">Play the full game</a>
+          <a class="btn" href="https://flipnmatch.onrender.com/" data-goatcounter-click="open-flip-n-match" target="_blank" rel="noopener">Play the full game</a>
         </div>
         <div class="game">
           <img class="shot" src="images/flip-n-match.webp" width="1476" height="1200" alt="Flip N Match mid-round on the easy level, with a pair of dogs and a pair of cats turned over" loading="lazy">
@@ -140,7 +141,7 @@
           <h2>Minecraft-Style Game Engine</h2>
           <p class="fact">99% fewer faces drawn. 60 FPS in your browser.</p>
           <p>A 3D block world written from scratch in C++ and OpenGL, with endless generated terrain, compiled to WebAssembly.</p>
-          <a class="btn" href="https://zorze23.github.io/voxel-engine/?v=3" target="_blank" rel="noopener">Open the demo</a>
+          <a class="btn" href="https://zorze23.github.io/voxel-engine/?v=3" data-goatcounter-click="open-game-engine" target="_blank" rel="noopener">Open the demo</a>
         </div>
         <img class="land" src="images/engine.webp" width="1040" height="740" alt="A misty green landscape of blocks and trees, drawn by the engine" loading="lazy">
       </div>
@@ -150,8 +151,8 @@
       <h2>More projects</h2>
       <div>
         <ul class="rows">
-          <li id="camera"><strong>360° camera mount</strong><span>Remote-controlled pan and tilt for wheelchair users. Team of five, C on an Arduino Uno.</span><a href="Wheelchair_Camera_Photos.pdf" target="_blank" rel="noopener">See photos</a></li>
-          <li><strong>ThriftGaming</strong><span>An online shop for refurbished consoles.</span><a href="https://thriftgaming.onrender.com/" target="_blank" rel="noopener">Visit the shop</a></li>
+          <li id="camera"><strong>360° camera mount</strong><span>Remote-controlled pan and tilt for wheelchair users. Team of five, C on an Arduino Uno.</span><a href="Wheelchair_Camera_Photos.pdf" data-goatcounter-click="open-camera-mount" target="_blank" rel="noopener">See photos</a></li>
+          <li><strong>ThriftGaming</strong><span>An online shop for refurbished consoles.</span><a href="https://thriftgaming.onrender.com/" data-goatcounter-click="open-thriftgaming" target="_blank" rel="noopener">Visit the shop</a></li>
         </ul>
         <p class="note">Some projects run on free hosting and can take up to a minute to wake up.</p>
       </div>
@@ -255,7 +256,7 @@
       <div class="talk">
         <div>
           <p class="big">Hiring for summer 2027? I’d like to hear from you.</p>
-          <p class="links stack"><a href="mailto:jorge.guetchom@gmail.com">jorge.guetchom@gmail.com</a> <a href="https://www.linkedin.com/in/jorge-guetchom-164602298" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/Zorze23" target="_blank" rel="noopener">GitHub</a></p>
+          <p class="links stack"><a href="mailto:jorge.guetchom@gmail.com" data-goatcounter-click="email">jorge.guetchom@gmail.com</a> <a href="https://www.linkedin.com/in/jorge-guetchom-164602298" data-goatcounter-click="linkedin" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/Zorze23" data-goatcounter-click="github" target="_blank" rel="noopener">GitHub</a></p>
         </div>
         <form action="https://formsubmit.co/jorge.guetchom@gmail.com" method="POST">
           <p id="sent" role="status" hidden>Your message was sent. Thank you!</p>
@@ -276,5 +277,6 @@
 
   <footer class="wrap"><span>© 2026 Jorge Guetchom</span><a href="#top">Back to top</a></footer>
   <script src="site.js?v=21"></script>
+  <script data-goatcounter="https://jorgeg.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
