@@ -33,11 +33,11 @@
   document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'), job = a && jobAt(a.getAttribute('href')); if (job) { e.preventDefault(); showJob(job); job.querySelector('button').focus({ preventScroll: true }); } });
   if (jobAt(location.hash)) showJob(jobAt(location.hash));
 
-  /* ---------- skills: click a card to see its projects ---------- */
+  /* ---------- skills: click a card to flip between its skills and its projects ---------- */
   for (const card of $$('.can article')) card.addEventListener('click', e => {
     if (e.target.closest('a')) return;
-    const b = card.querySelector('button'), list = card.querySelector('.made'), open = list.hidden;
-    list.hidden = !open; b.setAttribute('aria-expanded', String(open)); b.querySelector('span').textContent = open ? 'Hide projects' : 'See projects';
+    const on = card.classList.toggle('on'), [front, back] = card.children, keys = card.contains(document.activeElement);
+    front.inert = on; back.inert = !on; if (keys) (on ? back : front).querySelector('button').focus({ preventScroll: true });
   });
 
   /* ---------- SeatView: recordings that play only while they are on screen ---------- */

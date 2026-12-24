@@ -12,7 +12,7 @@
   <meta property="og:image" content="https://zorze23.github.io/ZorzePortfolio/images/preview.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2314171c' d='M0 0h32v32H0z'/%3E%3Cpath d='M5 21c5 0 6-3 10-5s7 1 12-7' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
   <link rel="preload" href="fonts/SchibstedGrotesk.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css?v=19">
+  <link rel="stylesheet" href="style.css?v=20">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jorge Guetchom Talom", "alternateName": "Jorge Guetchom", "url": "https://zorze23.github.io/ZorzePortfolio/", "email": "mailto:jorge.guetchom@gmail.com", "jobTitle": "Application developer and automation specialist", "worksFor": {"@type": "Organization", "name": "Department of National Defence"}, "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Ottawa"}, "knowsLanguage": ["en", "fr"], "knowsAbout": ["Python", "TypeScript", "JavaScript", "React", "Three.js", "C++", "C#", "C", "SQL", "Power BI", "Power Apps", "Copilot Studio", "Gemini API", "PostgreSQL", "OpenGL", "WebAssembly", "REST APIs", "Unit testing", "SAS"], "sameAs": ["https://www.linkedin.com/in/jorge-guetchom-164602298", "https://github.com/Zorze23"]}</script>
 </head>
 <body>
@@ -202,32 +202,47 @@
       <h2>Skills</h2>
       <div>
         <div class="can">
-          <article style="background:#e2ebe3">
-            <h3><button type="button" aria-expanded="false" aria-controls="can-apps">Full-stack apps <span>See projects</span></button></h3>
-            <ul class="made" id="can-apps" hidden>
-              <li><a href="#nutrivue">NutriVue</a> AI nutrition tracker</li>
-              <li><a href="#tsb">Federal Pipeline Database</a> Website rebuilt in React</li>
-              <li><a href="#tsb">Federal Marine website</a> Updated in C# and AngularJS</li>
-            </ul>
-            <ul class="know"><li>TypeScript</li><li>React</li><li>Python</li><li>C#</li><li>PostgreSQL</li><li>REST APIs</li></ul>
+          <article style="--card:#e2ebe3">
+            <div class="side">
+              <h3><button type="button">Full-stack apps <span>See projects</span></button></h3>
+              <ul class="know"><li>TypeScript</li><li>React</li><li>Python</li><li>C#</li><li>PostgreSQL</li><li>REST APIs</li></ul>
+            </div>
+            <div class="side back" inert>
+              <h3><button type="button">Full-stack apps <span>See skills</span></button></h3>
+              <ul class="made">
+                <li><a href="#nutrivue">NutriVue</a> AI nutrition tracker</li>
+                <li><a href="#tsb">Federal Pipeline Database</a> Website rebuilt in React</li>
+                <li><a href="#tsb">Federal Marine website</a> Updated in C# and AngularJS</li>
+              </ul>
+            </div>
           </article>
-          <article style="background:#e3ebf3">
-            <h3><button type="button" aria-expanded="false" aria-controls="can-data">Data and AI <span>See projects</span></button></h3>
-            <ul class="made" id="can-data" hidden>
-              <li><a href="#dashboards">Safety dashboards</a> Used by more than 120 staff</li>
-              <li><a href="#tsb">Query apps</a> Four Power BI apps for investigators</li>
-              <li><a href="#dnd">AI agents</a> Draft Word documents</li>
-              <li><a href="#dnd">Contract forecast</a> Spending predicted to 2034</li>
-            </ul>
-            <ul class="know"><li>Power BI</li><li>SQL</li><li>SAS</li><li>Python</li><li>Copilot Studio</li><li>Gemini API</li><li>Power Apps</li></ul>
+          <article style="--card:#e3ebf3">
+            <div class="side">
+              <h3><button type="button">Data and AI <span>See projects</span></button></h3>
+              <ul class="know"><li>Power BI</li><li>SQL</li><li>SAS</li><li>Python</li><li>Copilot Studio</li><li>Gemini API</li><li>Power Apps</li></ul>
+            </div>
+            <div class="side back" inert>
+              <h3><button type="button">Data and AI <span>See skills</span></button></h3>
+              <ul class="made">
+                <li><a href="#dashboards">Safety dashboards</a> Used by more than 120 staff</li>
+                <li><a href="#tsb">Query apps</a> Four Power BI apps for investigators</li>
+                <li><a href="#dnd">AI agents</a> Draft Word documents</li>
+                <li><a href="#dnd">Contract forecast</a> Spending predicted to 2034</li>
+              </ul>
+            </div>
           </article>
-          <article style="background:#e6dce5">
-            <h3><button type="button" aria-expanded="false" aria-controls="can-threed">3D and graphics <span>See projects</span></button></h3>
-            <ul class="made" id="can-threed" hidden>
-              <li><a href="#seatview">SeatView</a> 3D view from any seat</li>
-              <li><a href="#engine">Minecraft-style game engine</a> A block world from scratch</li>
-            </ul>
-            <ul class="know"><li>C++</li><li>OpenGL</li><li>WebAssembly</li><li>JavaScript</li><li>Three.js</li><li>Unit testing</li></ul>
+          <article style="--card:#e6dce5">
+            <div class="side">
+              <h3><button type="button">3D and graphics <span>See projects</span></button></h3>
+              <ul class="know"><li>C++</li><li>OpenGL</li><li>WebAssembly</li><li>JavaScript</li><li>Three.js</li><li>Unit testing</li></ul>
+            </div>
+            <div class="side back" inert>
+              <h3><button type="button">3D and graphics <span>See skills</span></button></h3>
+              <ul class="made">
+                <li><a href="#seatview">SeatView</a> 3D view from any seat</li>
+                <li><a href="#engine">Minecraft-style game engine</a> A block world from scratch</li>
+              </ul>
+            </div>
           </article>
         </div>
         <p class="note">I also work with C, Java, Angular, Node.js, Express, ASP.NET Core, FastAPI, Android, Firebase, Pandas, NumPy, DAX, SQL Server, MySQL, MongoDB, Docker, Azure and Azure DevOps.</p>
@@ -259,6 +274,6 @@
   </main>
 
   <footer class="wrap"><span>© 2026 Jorge Guetchom</span><a href="#top">Back to top</a></footer>
-  <script src="site.js?v=20"></script>
+  <script src="site.js?v=21"></script>
 </body>
 </html>
