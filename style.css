@@ -161,15 +161,21 @@ section[id].about { padding-top: 0; }
 .back, .on .side { transform: rotateY(180deg); }
 .on .back { transform: rotateY(360deg); }
 .can article:hover .side { box-shadow: 0 0 0 2px var(--accent); }
-.can h3 { font-size: 1.5rem; }
+.can h3 { font-size: 1.5rem; flex: none; }
 .can h3 button { display: block; width: 100%; text-align: left; font-weight: 600; letter-spacing: -.02em; }
 .can h3 span { display: block; width: max-content; margin-top: 8px; font-size: 1rem; font-weight: 500; letter-spacing: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .28em; }
 .can ul { list-style: none; padding: 0; margin-top: 20px; }
 .can li { border-top: 1px solid rgb(20 37 58 / .14); }
 .know { font-weight: 500; }
 .know li { padding: 9px 0; }
-.made li { padding: 12px 0; line-height: 1.4; }
-.made a { display: block; width: max-content; max-width: 100%; color: var(--ink); font-weight: 600; text-underline-offset: .2em; }
+.back { display: flex; flex-direction: column; padding-bottom: 26px; }
+.can .made { flex: 1; display: grid; grid-auto-rows: 1fr; gap: 10px; }
+.can .made li { display: grid; border: 0; }
+.made a { display: flex; flex-direction: column; justify-content: center; padding: 8px 18px; border-radius: 5px; background: #fff; color: var(--ink); text-decoration: none; line-height: 1.4; transition: box-shadow .18s; }
+.made a:hover { box-shadow: 0 0 0 2px var(--accent); }
+.made b { font-weight: 600; }
+.made a:hover b { text-decoration: underline; text-underline-offset: .2em; }
+.made span { font-size: 1rem; color: var(--soft); }
 .can + .note { margin-top: 24px; }
 
 /* contact */
