@@ -39,7 +39,7 @@ nav a { padding: 10px 0; color: var(--soft); }
 nav a:hover, nav a[aria-current] { color: var(--ink); }
 nav .cv { color: var(--bg); background: var(--fg); padding: 9px 18px; border-radius: 4px; }
 .btn { display: inline-flex; align-items: center; min-height: 50px; padding: 10px 24px; border-radius: 4px; background: var(--fg); color: var(--bg); border: 1px solid var(--fg); font-weight: 500; text-decoration: none; }
-.hero .btn:not(.line), #contact form button { background: var(--accent); border-color: var(--accent); color: #fff; }
+.hero .btn:not(.line) { background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn.line { background: none; color: var(--fg); }
 .btn:hover, form button:hover { opacity: .84; }
 nav .cv, .btn.line { transition: background-color .18s, color .18s, border-color .18s, box-shadow .18s, transform .18s; }
@@ -162,6 +162,7 @@ section[id].about { padding-top: 0; }
 #skillOut { margin-top: 22px; min-height: 5em; max-width: 44em; color: var(--soft); }
 
 /* contact */
+#contact .note { color: color-mix(in srgb, var(--fg) 86%, var(--bg)); }
 .talk { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: calc(var(--gap)*2); }
 .stack { flex-direction: column; align-items: flex-start; margin-top: 24px; }
 label { display: block; font-weight: 500; margin: 22px 0 6px; }
