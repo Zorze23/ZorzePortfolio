@@ -162,6 +162,8 @@ section[id].about { padding-top: 0; }
 #skillOut { margin-top: 22px; min-height: 5em; max-width: 44em; color: var(--soft); }
 
 /* contact */
+#contact input, #contact textarea { background: #fff; color: #14253a; }
+#contact input:focus, #contact textarea:focus { box-shadow: 0 0 0 3px #14253a; }
 #contact .note { color: color-mix(in srgb, var(--fg) 86%, var(--bg)); }
 .talk { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: calc(var(--gap)*2); }
 .stack { flex-direction: column; align-items: flex-start; margin-top: 24px; }
