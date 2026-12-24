@@ -158,8 +158,8 @@ section[id].about { padding-top: 0; }
 .can { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .can article { display: grid; perspective: 1400px; cursor: pointer; }
 .side { grid-area: 1 / 1; border-radius: 6px; padding: 26px 28px 18px; background: var(--card); backface-visibility: hidden; -webkit-backface-visibility: hidden; transition: transform .6s cubic-bezier(.3, .7, .2, 1), box-shadow .18s; }
-.back, .on .side { transform: rotateY(180deg); }
-.on .back { transform: rotateY(360deg); }
+.side.back, .on .side { transform: rotateY(180deg); }
+.on .side.back { transform: rotateY(360deg); }
 .can article:hover .side { box-shadow: 0 0 0 2px var(--accent); }
 .can h3 { font-size: 1.5rem; flex: none; }
 .can h3 button { display: block; width: 100%; text-align: left; font-weight: 600; letter-spacing: -.02em; }
@@ -168,7 +168,7 @@ section[id].about { padding-top: 0; }
 .can li { border-top: 1px solid rgb(20 37 58 / .14); }
 .know { font-weight: 500; }
 .know li { padding: 9px 0; }
-.back { display: flex; flex-direction: column; padding-bottom: 26px; }
+.side.back { display: flex; flex-direction: column; padding-bottom: 26px; }
 .can .made { flex: 1; display: grid; grid-auto-rows: 1fr; gap: 10px; }
 .can .made li { display: grid; border: 0; }
 .made a { display: flex; flex-direction: column; justify-content: center; padding: 8px 18px; border-radius: 5px; background: #fff; color: var(--ink); text-decoration: none; line-height: 1.4; transition: box-shadow .18s; }
