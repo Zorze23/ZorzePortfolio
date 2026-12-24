@@ -24,9 +24,9 @@ h3 { font-size: 1.375rem; }
 p { text-wrap: pretty; }
 .big { font-size: clamp(1.375rem, 2.1vw, 1.75rem); line-height: 1.32; letter-spacing: -.018em; }
 .note, .tech, .when { color: var(--soft); font-size: 1rem; }
-.links a, .rows a, #skillOut a, footer a, #again { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .28em; font-weight: 500; }
+.links a, .rows a, footer a, #again { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .28em; font-weight: 500; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 28px; }
-.links a:hover, .rows a:hover, #skillOut a:hover, footer a:hover, #again:hover { color: var(--blue); }
+.links a:hover, .rows a:hover:hover, footer a:hover, #again:hover { color: var(--blue); }
 
 /* header */
 header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid transparent; }
@@ -153,13 +153,21 @@ section[id].about { padding-top: 0; }
 .rows a { justify-self: end; }
 .rows + .note { margin-top: 16px; }
 
-/* about */
-#skills { display: flex; flex-wrap: wrap; gap: 4px 26px; margin: 18px 0 0; font-size: clamp(1.375rem, 2.2vw, 1.75rem); letter-spacing: -.02em; line-height: 1.3; }
-#skills button { padding: 4px 0; border-bottom: 2px solid transparent; }
-#skills button:hover { color: var(--blue); }
-#skills button[aria-pressed=true] { color: var(--blue); border-color: var(--blue); }
-#skills.on button[aria-pressed=false]:not(:hover) { color: color-mix(in srgb, var(--fg) 58%, var(--bg)); }
-#skillOut { margin-top: 22px; min-height: 5em; max-width: 44em; color: var(--soft); }
+/* skills: three cards that open to show their projects */
+#skillset { grid-template-columns: minmax(0, 1fr); row-gap: 32px; }
+.can { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.can:not(:has(.made:not([hidden]))) { align-items: stretch; }
+.can article { border-radius: 6px; padding: 26px 28px 18px; cursor: pointer; transition: box-shadow .18s; }
+.can article:hover { box-shadow: 0 0 0 2px var(--accent); }
+.can h3 { font-size: 1.5rem; }
+.can h3 button { display: block; width: 100%; text-align: left; font-weight: 600; letter-spacing: -.02em; }
+.can h3 span { display: block; width: max-content; margin-top: 8px; font-size: 1rem; font-weight: 500; letter-spacing: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .28em; }
+.can ul { list-style: none; padding: 0; }
+.made { margin-top: 18px; padding: 16px 18px !important; border-radius: 4px; background: #fff; display: grid; gap: 12px; line-height: 1.4; }
+.made a { display: block; width: max-content; max-width: 100%; color: var(--ink); font-weight: 600; text-underline-offset: .2em; }
+.know { margin-top: 20px; font-weight: 500; }
+.know li { padding: 9px 0; border-top: 1px solid rgb(20 37 58 / .14); }
+.can + .note { margin-top: 24px; }
 
 /* contact */
 #contact input, #contact textarea { background: #fff; color: #14253a; }
@@ -206,6 +214,7 @@ footer { display: flex; justify-content: space-between; padding: 28px 0 40px; bo
   .land { height: 78vw; margin-top: -40px; }
   .talk { grid-template-columns: minmax(0, 1fr); }
   .jobs { display: block; }
+  .can { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .jobs article { display: block; border-top: 1px solid var(--line); }
   .jobs h3 button { position: relative; padding: 18px 40px 18px 0; border: 0; }
   .jobs h3 button:hover { background: none; }
@@ -220,4 +229,4 @@ footer { display: flex; justify-content: space-between; padding: 28px 0 40px; bo
     .talk { row-gap: 44px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } :root, .cards button > span { transition: none; } }
-@media print { .jobs, .jobs article { display: block; } .jobs article .panel { display: block !important; visibility: visible !important; } header, form { display: none; } .proj { min-height: 0; padding: 24px 0; } }
+@media print { .made { display: grid !important; } .jobs, .jobs article { display: block; } .jobs article .panel { display: block !important; visibility: visible !important; } header, form { display: none; } .proj { min-height: 0; padding: 24px 0; } }

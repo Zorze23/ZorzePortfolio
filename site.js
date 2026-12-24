@@ -33,41 +33,12 @@
   document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'), job = a && jobAt(a.getAttribute('href')); if (job) { e.preventDefault(); showJob(job); job.querySelector('button').focus({ preventScroll: true }); } });
   if (jobAt(location.hash)) showJob(jobAt(location.hash));
 
-  /* ---------- skills: every entry comes from the résumé ---------- */
-  const USED = {
-    'Python': [['dnd', 'the Monte Carlo contract forecast'], ['nutrivue', 'NutriVue’s backend']],
-    'TypeScript': [['tsb', 'the Federal Pipeline Database site'], ['nutrivue', 'NutriVue']],
-    'JavaScript': [['seatview', 'SeatView']],
-    'Three.js': [['seatview', 'SeatView’s 3D venues']],
-    'React': [['tsb', 'the Federal Pipeline Database site']],
-    'C++': [['engine', 'the Minecraft-style game engine']],
-    'C#': [['tsb', 'the Federal Marine site']],
-    'C': [['camera', 'the 360° camera mount']],
-    'SQL': [['analyst', 'extracting and analyzing safety data']],
-    'Power BI': [['dashboards', 'three safety dashboards'], ['tsb', 'four query apps']],
-    'Power Apps': [['analyst', 'employee feedback forms']],
-    'Copilot Studio': [['dnd', 'two AI agents that draft Word documents']],
-    'Gemini API': [['nutrivue', 'recognizing foods in meal photos']],
-    'PostgreSQL': [['nutrivue', 'NutriVue’s database']],
-    'OpenGL': [['engine', 'the Minecraft-style game engine’s graphics']],
-    'WebAssembly': [['engine', 'running the engine in a browser']],
-    'REST APIs': [['tsb', 'the Federal Pipeline Database site']],
-    'Unit testing': [['engine', 'the Minecraft-style game engine, on Linux and Windows']],
-    'SAS': [['analyst', 'extracting and analyzing safety data']]
-  };
-  const ALSO = $('#skillOut').textContent;
-  const out = $('#skillOut'), box = $('#skills');
-  for (const b of $$('#skills button')) {
-    const k = b.textContent;
-    b.onclick = () => {
-      const on = b.getAttribute('aria-pressed') !== 'true';
-      $$('#skills button').forEach(x => x.setAttribute('aria-pressed', 'false')); box.classList.toggle('on', on);
-      if (!on) { out.textContent = ALSO; return; }
-      b.setAttribute('aria-pressed', 'true'); out.textContent = 'I used ' + k.replace(/^Unit/, 'unit') + ' for ';
-      USED[k].forEach(([id, t], i) => { if (i) out.append(' and '); const a = document.createElement('a'); a.href = '#' + id; a.textContent = t; out.append(a); });
-      out.append('.');
-    };
-  }
+  /* ---------- skills: click a card to see its projects ---------- */
+  for (const card of $$('.can article')) card.addEventListener('click', e => {
+    if (e.target.closest('a')) return;
+    const b = card.querySelector('button'), list = card.querySelector('.made'), open = list.hidden;
+    list.hidden = !open; b.setAttribute('aria-expanded', String(open)); b.querySelector('span').textContent = open ? 'Hide projects' : 'See projects';
+  });
 
   /* ---------- SeatView: recordings that play only while they are on screen ---------- */
   const film = $('#seatVid'), hold = $('#seatPlay'); let paused = matchMedia('(prefers-reduced-motion: reduce)').matches, inView = false;
